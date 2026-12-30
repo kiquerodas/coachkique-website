@@ -239,3 +239,10 @@
   #enfoque.approach-brochure::after{background:linear-gradient(0deg,rgba(3,13,27,.97),rgba(3,13,27,.85) 55%,rgba(3,13,27,.53));}
   .benefits.benefits-photo::after{background:linear-gradient(0deg,rgba(3,14,27,.98),rgba(3,14,27,.90) 52%,rgba(3,14,27,.55));}
 }
+
+/* V12.3 – Complete Coach Kique header artwork; preserve the original logo file. */
+.topbar .brand.brand--complete{position:relative;display:block;flex:0 0 auto;width:245px;max-width:100%}
+.topbar .brand.brand--complete img{display:block;width:100%;height:auto;object-fit:contain;mix-blend-mode:normal}
+.topbar .brand.brand--complete::after{content:"";position:absolute;inset:0;pointer-events:none;background:url("assets/coach-logo-full.webp") center/100% 100% no-repeat;filter:brightness(0) invert(1);clip-path:inset(65% 35% 17% 8%)}
+@media(max-width:980px){.topbar .brand.brand--complete{width:205px}}
+@media(max-width:720px){.topbar .brand.brand--complete{width:195px}}
